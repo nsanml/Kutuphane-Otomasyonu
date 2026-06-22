@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/dosyalar">
+        <file>resim/1.png</file>
+        <file>resim/2.png</file>
+        <file>resim/3.png</file>
+        <file>resim/4.png</file>
+        <file>resim/bos.png</file>
+        <file>resim/kitap.png</file>
+        <file>resim/uyeguncelleme.png</file>
+        <file>resim/uyekayit.png</file>
+        <file>resim/uyesil.png</file>
+        <file>resim/uyesorgu.png</file>
+        <file>resim/oduncaldi.png</file>
+        <file>resim/kitapbitmis.png</file>
+        <file>resim/oduncal.png</file>
+        <file>resim/borc_ode.png</file>
+        <file>resim/basarisiz.png</file>
+        <file>resim/giris.png</file>
+        <file>resim/borc.png</file>
+        <file>resim/5.png</file>
+    </qresource>
+</RCC>
